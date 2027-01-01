@@ -1,0 +1,10 @@
+[project]
+name = "giong"
+version = "0.0.1"
+description = "Vietnamese text to sounds, Northern accent"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
