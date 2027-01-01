@@ -1,0 +1,8 @@
+.cache/
+data/
+models/
+runs/
+.venv/
+__pycache__/
+*.wav
+.DS_Store
