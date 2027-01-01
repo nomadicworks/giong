@@ -2,7 +2,7 @@
 
 Goal: one Vietnamese voice that sounds like a person, small enough to run offline on Android, iOS, the web and cheap boards.
 
-**Status: we have no voice model of our own.** What exists today:
+**Status: stopped on 2 January 2027. No further work is planned.** An existing small model, [VietTiny-TTS](https://github.com/quzanh1130/VietTiny-TTS), was judged good enough, so use that. We have no voice model of our own. What exists today:
 
 - [A listening page](https://nomadicworks.github.io/giong/): the same 20 sentences from a real speaker and several small systems.
 - Vietnamese text-to-sounds rules (Northern accent, six tones, numbers, dates, times, units), with tests.
